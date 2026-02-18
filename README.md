@@ -14,7 +14,7 @@ The AI Mock Interviewer addresses the need for on-demand technical interview pra
 * **Qualitative Analysis:** AI-driven assessment for Elaborative answers, providing contextual feedback and ideal solution comparisons.
 
 
-* **Customizable Parameters:** Users can configure interview type (MCQ vs. Elaborative) and session length (5, 10, or 15 questions).
+* **Customizable Parameters:** Users can configure interview type (MCQ vs. Elaborative) and session length (5 or 10 questions).
 
 ## Technical Architecture
 
